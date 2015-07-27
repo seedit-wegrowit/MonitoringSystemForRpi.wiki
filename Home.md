@@ -9,6 +9,6 @@ The distro will be available in September (maybe a bit before).
 
 Hope you will like it and use it !
 
-### Thanks to all the mentioned website for helping doing this project.     
+### Thanks to all the mentioned websites for helping doing this project.     
 
 
