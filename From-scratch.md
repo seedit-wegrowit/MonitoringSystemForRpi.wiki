@@ -20,6 +20,7 @@ Once it's finished, mount the SD card from windows.
 This will give you access to the future /boot partition of your RPI.  
 Copy the wpa_supplicant.conf file there.  
 
+
 ### Boot the PI
 Insert the SD card in your Raspberry pi and power it on with a keyboard and a screen plugged to it.  
 The Raspi-config graphic window will appear.  
@@ -38,15 +39,17 @@ Login as pi with the default password: "raspberry".
 ### Pre-settings
 Before connecting remotely, you'll have to do the following:   
 
-+enable root user: 
+
++enable root user:   
 `pi@hostname $ sudo passwd root`  
 Choose your root password.  
-+copy the wpa_supplicant.conf from the /boot partition to your /etc/wpa_supplicant/ folder  
++copy the wpa_supplicant.conf from the /boot partition to your /etc/wpa_supplicant/ folder   
 `pi@hostname $ sudo cp /boot/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant.conf`  
-+edit the hostname file to change your hostname  
-`pi@hostname $ sudo vi /etc/hostname`  
-+edit the hosts file with your own hostname:  
-`pi@hostname $ sudo vi /etc/hosts`  
++edit the hostname file to change your hostname   
+`pi@hostname $ sudo vi /etc/hostname`   
++edit the hosts file with your own hostname:   
+`pi@hostname $ sudo vi /etc/hosts`   
+
 
 At this stage, the RPI is set up to connect remotely on it via a hotspot created by an Android phone.  
 For more details about creating a hotspot with Android check the corresponding section of this wiki.  
@@ -54,24 +57,49 @@ Halt the raspberry pi by typing:
 `pi@hostname $ sudo halt`   
  
 Unplug the keyboard and the screen. Plug you USB dongle. Activate the hotspot on your phone and boot the RPI.  
+  
 
 ## Application configuration  
 
+Internet connection is needed for these steps.  
 
 
+### Update and download the needed packages  
 
 
+`pi@hostname $ sudo apt-get update && sudo apt-get upgrade`   
+`pi@hostname $ sudo apt-get install -y build-essential python-dev git`
 
 
-sudo apt-get update && sudo pat-get upgrade
-sudo apt-get install -y build-essential python-dev git
------- Sensor settings -----
-git clone https://github.com/adafruit/Adafruit_Python_DHT.git  
-sudo python setup.py install
-make proper directories: 
-mkdir -p /home/pi/projects/temp-and-humidity  
-mkdir -p /home/pi/projects/temp-and-humidity/sensor-values 
+### Sensor settings    
 
-sudo easy_install apscheduler
-sudo easy_install requests
-sudo apt-get install python-rpi.gpio
+Make proper directories:    
+
+
+`pi@hostname $ mkdir projects sources`  
+`pi@hostname $ mkdir ~/projects/cameraIrLed ~/projects/humTempScript  ~/projects/maintenanceScripts`
+
+Go to your sources directory:  
+`pi@hostname $ cd sources`  
+Clone the Adafruit_Python_DHT:   
+`pi@hostname $ git clone https://github.com/adafruit/Adafruit_Python_DHT.git`  
+
+
+Go to the created directory:   
+`pi@hostname $ cd ~/sources/Adafruit_Python_DHT`   
+`pi@hostname $ sudo python setup.py install`     
+
+
+Clone the spidev directory:   
+`pi@hostname $  cd ~/sources`   
+`pi@hostname $  git clone https://github.com/Gadgetoid/py-spidev/`   
+`pi@hostname $  cd py_spidev`   
+`pi@hostname $ sudo make install`   
+
+Install the following librairies for python:   
+
+`pi@hostname $ sudo easy_install apscheduler`   
+`pi@hostname $ sudo easy_install requests`   
+`pi@hostname $ sudo apt-get install python-rpi.gpio`   
+
+
