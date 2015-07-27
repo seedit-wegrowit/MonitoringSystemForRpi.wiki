@@ -59,47 +59,4 @@ Halt the raspberry pi by typing:
 Unplug the keyboard and the screen. Plug you USB dongle. Activate the hotspot on your phone and boot the RPI.  
   
 
-## Application configuration  
-
-Internet connection is needed for these steps.  
-
-
-### Update and download the needed packages  
-
-
-`pi@hostname $ sudo apt-get update && sudo apt-get upgrade`   
-`pi@hostname $ sudo apt-get install -y build-essential python-dev git`
-
-
-### Sensor settings    
-
-Make proper directories:    
-
-
-`pi@hostname $ mkdir projects sources`  
-`pi@hostname $ mkdir ~/projects/cameraIrLed ~/projects/humTempScript  ~/projects/maintenanceScripts`
-
-Go to your sources directory:  
-`pi@hostname $ cd sources`  
-Clone the Adafruit_Python_DHT:   
-`pi@hostname $ git clone https://github.com/adafruit/Adafruit_Python_DHT.git`  
-
-
-Go to the created directory:   
-`pi@hostname $ cd ~/sources/Adafruit_Python_DHT`   
-`pi@hostname $ sudo python setup.py install`     
-
-
-Clone the spidev directory:   
-`pi@hostname $  cd ~/sources`   
-`pi@hostname $  git clone https://github.com/Gadgetoid/py-spidev/`   
-`pi@hostname $  cd py_spidev`   
-`pi@hostname $ sudo make install`   
-
-Install the following librairies for python:   
-
-`pi@hostname $ sudo easy_install apscheduler`   
-`pi@hostname $ sudo easy_install requests`   
-`pi@hostname $ sudo apt-get install python-rpi.gpio`   
-
-
+Go to the Application configuration wiki page for the following steps.   
