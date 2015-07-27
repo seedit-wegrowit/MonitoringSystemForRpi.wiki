@@ -6,7 +6,12 @@ Or you can pull the present git repro:
 
 `pi@hostname $ git clone https://github.com/seedit-wegrowit/MonitoringSystemForRpi/`   
 
-This will be usefull to have the .profile, the .vnc configuration, the vncPi starting script, the .ssh folder created (you'll have to generate your own set of keys) and other files, the transferK file for non interactive ssh on-going connections, the project directories architecture.    
+This will be usefull to have the    
++.profile, 
++the .vnc configuration, 
++the vncPi starting script, the .ssh folder created (you'll have to generate your own set of keys) 
++the transferK file for non interactive ssh on-going connections, 
++the project directories architecture.    
 
 
 You'll still need to do the following steps:   
