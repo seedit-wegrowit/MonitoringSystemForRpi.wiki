@@ -1,4 +1,4 @@
-# folder description    
+# Folder description    
 
 ## This is the folder architecture.   
 I will explain all files    
