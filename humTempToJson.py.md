@@ -1,7 +1,7 @@
 # humTempToJson.py
 
 I will explain the code here.
-
+This script has to be ran as root.     
 
 
 <b>Lines 1 to 6:</b> import needed librairies      
