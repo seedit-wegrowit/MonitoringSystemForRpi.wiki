@@ -58,3 +58,41 @@ transferK is the script loaded with the .profile to enable ssh connection in non
     
 wpa_supplicant.conf is to be copied to /etc/wpa_supplicant/ fter changing ower:group to root     
 
+
+## application folder
+
++cameraIrLed    
++humTempScript    
++maintenanceScripts     
+
+-cameraIrLed contains the scripts to periodically take pictures. I can be set up via a cron or vi python appshceduler. You secondary server configuration has to be edited in those files.         
+Files are the following, naming indicated the use:      
++pictures (folder where pics are stored)      
++takePictureForCron     
++takePictureWithScheduler     
+
+
+
+-humTempScript contains the scripts to read the sensors measurements, also the logs files to be sent to the secondary server. Files are the following:     
+-humTempToJson.py      
+-Measurements      
+-sensorValues    
+
+humTempToJson.py is the main script  here. It's loaded by the humTempDeamon More explanation will be give in corresponding part.     
+Measurements and sensorValues are the folders where the logs are stored.      
+
+
++maintenanceScripts is where the maintenantce scripts are stored. It contains:     
++deployScript      
++logTarCopyToServer         
++remoteConnection        
+
+
+deployScript is to deploy new software on a local network to other RPI      
+logTarCopyToServer is to tar the log files from the ~/projects/humTempScript/sensorValues to the ~/projects/humTempScript/Measurements and send them to the secondary server. Some ssh configuration is needed there.         
+remoteConnection is used to copy the hostname-IP file to the secondary server and enable the reverse ssh tunnel from the secondary server. Then from the secondary server you can connect to you RPI with the following command:      
+`ssh pi@localhost -p xxxx`      
+Some ssh configuration is needed there.      
+
+
+
