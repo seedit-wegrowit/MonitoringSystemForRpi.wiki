@@ -17,6 +17,8 @@ This will be usefull to have the
 You'll still need to do the following steps:   
 
 ### Update and download the needed packages  
+Don't update the kenel to the 4 version !!!!              
+`Linux hostname 3.18.11+ #781 PREEMPT Tue Apr 21 18:02:18 BST 2015 armv6l GNU/Linux`      
 
 
 `pi@hostname $ sudo apt-get update && sudo apt-get upgrade`   
