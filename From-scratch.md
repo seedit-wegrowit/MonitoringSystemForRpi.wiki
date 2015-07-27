@@ -22,20 +22,46 @@ Copy the wpa_supplicant.conf file there.
 
 ### Boot the PI
 Insert the SD card in your Raspberry pi and power it on with a keyboard and a screen plugged to it.  
+The Raspi-config graphic window will appear.  
++expand your system  
++enable the Picamera  
++enable ssh  
++change the hostname and locals if you wish to   
+
+Exit and reboot.   
+
+### First logging   
+
 You'll see a login prompt.  
 Login as pi with the default password: "raspberry".    
 
 ### Pre-settings
-Before connecting remotely, you'll have to edit the following files:  
+Before connecting remotely, you'll have to do the following:   
+
++enable root user: 
+`pi@hostname $ sudo passwd root`  
+Choose your root password.  
++copy the wpa_supplicant.conf from the /boot partition to your /etc/wpa_supplicant/ folder  
+`pi@hostname $ sudo cp /boot/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant.conf`  
++edit the hostname file to change your hostname  
+`pi@hostname $ sudo vi /etc/hostname`  
++edit the hosts file with your own hostname:  
+`pi@hostname $ sudo vi /etc/hosts`  
+
+At this stage, the RPI is set up to connect remotely on it via a hotspot created by an Android phone.  
+For more details about creating a hotspot with Android check the corresponding section of this wiki.  
+Halt the raspberry pi by typing:   
+`pi@hostname $ sudo halt`   
+ 
+Unplug the keyboard and the screen. Plug you USB dongle. Activate the hotspot on your phone and boot the RPI.  
+
+## Application configuration  
 
 
 
 
-Add the wpaconfig file on the sd from windows.
 
-rpi-config: expand system, change hostaname, change apssword.
 
-log, enable root password, copy the wpa file to /etc/wpa...
 
 sudo apt-get update && sudo pat-get upgrade
 sudo apt-get install -y build-essential python-dev git
