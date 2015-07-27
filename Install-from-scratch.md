@@ -1,4 +1,4 @@
-# From scratch
+# Install from scratch
 
 ## Get the OS  
 
