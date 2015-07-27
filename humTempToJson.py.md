@@ -8,7 +8,7 @@ I will explain the code here.
 <b>Lines 8 to 27:</b> set all the needed variables      
 <b>Lines 29 to 32 :</b> open serial port      
 <b>Lines 34 to 43:</b> Function to retrieve mesurements from the MCP3008. The values of all 7 input are loaded to an array. The values of the array are used in the loop (bottom of the file).       
-<b>Lines 46 to 49:</b> Function to get the MAC adress of the wlan device
+<b>Lines 46 to 49:</b> Function to get the MAC adress of the wlan device       
 <b>Lines 55 to 58:</b> Function to get the current date and save it in the todayDate variable>    
 <b>Lines 61 to 66:</b> Fuctnion to check the date has changed.    
 <b>Lines 70 to 74:</b> Fuction to erase data of the buffer is case the internet connection is lost (avoid memory leak).     
