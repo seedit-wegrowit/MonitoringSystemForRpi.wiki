@@ -1,0 +1,19 @@
++drwxr-xr-x 8 pi pi    4096 Jul 27 13:07 .      
++drwxr-xr-x 7 pi root  4096 Jul 27 12:29 ..      
++-rw-r--r-- 1 pi pi    8510 Jul 27 12:42 activity.log      
++-rw-r--r-- 1 pi pi      53 Jul 27 12:42 hostame-IP      
++-rw-r--r-- 1 pi pi       8 Jul 27 13:07 hostname      
++-rw-r--r-- 1 pi pi     259 Jul 27 13:07 hosts      
++-rw-r--r-- 1 pi pi    1638 Jul 27 13:07 humTempDaemon      
++-rw-r--r-- 1 pi pi   18047 Jul 27 12:42 LICENSE      
++-rw-r--r-- 1 pi pi    2077 Jul 27 13:07 .profile      
++drwxr-xr-x 5 pi pi    4096 Jul 27 12:42 projects      
++drwxr-xr-x 4 pi pi    4096 Jul 27 12:42 .python-eggs      
++-rw-r--r-- 1 pi pi    3167 Jul 27 13:07 README.md      
++drwxr-xr-x 3 pi pi    4096 Jul 27 12:42 sources      
++drwxr-xr-x 2 pi pi    4096 Jul 27 12:42 .ssh      
++-rw-r--r-- 1 pi pi     141 Jul 27 12:42 transferK      
++drwxr-xr-x 2 pi pi    4096 Jul 27 13:07 .vnc      
++-rw-r--r-- 1 pi pi     119 Jul 27 13:07 vncPi      
++-rw-r--r-- 1 pi pi     179 Jul 27 13:07 wpa_supplicant.conf      
+
